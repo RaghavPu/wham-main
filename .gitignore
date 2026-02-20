@@ -1,0 +1,12 @@
+checkpoints/
+output/
+dataset/body_models/
+examples/*.mov
+examples/*.mp4
+__pycache__/
+*.pyc
+*.pth
+*.tar
+*.pt
+
+third-party/
